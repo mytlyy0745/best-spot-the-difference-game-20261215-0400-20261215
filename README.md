@@ -1,5 +1,9 @@
 # 双生小镇 · Twin Town Spotter
 
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/mytlyy0745/best-spot-the-difference-game-20261215-0400-20261215/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/mytlyy0745/best-spot-the-difference-game-20261215-0400-20261215/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+
 A spot-the-difference game in four hand-painted-feeling paper-cut scenes:
 harbour dawn, dusk market, snow cabin, moon greenhouse. Two near-identical
 pictures sit side by side; click either one where they differ and a gold
